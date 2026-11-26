@@ -1,0 +1,102 @@
+{
+ "e1": {
+  "resourceType": "ServiceRequest",
+  "id": "e1-order",
+  "status": "draft",
+  "intent": "order",
+  "subject": {
+   "reference": "Patient/e1"
+  },
+  "code": {
+   "coding": [
+    {
+     "system": "http://www.ama-assn.org/go/cpt",
+     "code": "72148",
+     "display": "MRI lumbar spine without contrast"
+    }
+   ],
+   "text": "MRI lumbar spine without contrast"
+  },
+  "authoredOn": "2026-11-30"
+ },
+ "e2": {
+  "resourceType": "ServiceRequest",
+  "id": "e2-order",
+  "status": "draft",
+  "intent": "order",
+  "subject": {
+   "reference": "Patient/e2"
+  },
+  "code": {
+   "coding": [
+    {
+     "system": "http://www.ama-assn.org/go/cpt",
+     "code": "72148",
+     "display": "MRI lumbar spine without contrast"
+    }
+   ],
+   "text": "MRI lumbar spine without contrast"
+  },
+  "authoredOn": "2026-11-30"
+ },
+ "e3": {
+  "resourceType": "ServiceRequest",
+  "id": "e3-order",
+  "status": "draft",
+  "intent": "order",
+  "subject": {
+   "reference": "Patient/e3"
+  },
+  "code": {
+   "coding": [
+    {
+     "system": "http://www.ama-assn.org/go/cpt",
+     "code": "27447",
+     "display": "Total knee arthroplasty"
+    }
+   ],
+   "text": "Total knee arthroplasty"
+  },
+  "authoredOn": "2026-11-30"
+ },
+ "e4": {
+  "resourceType": "ServiceRequest",
+  "id": "e4-order",
+  "status": "draft",
+  "intent": "order",
+  "subject": {
+   "reference": "Patient/e4"
+  },
+  "code": {
+   "coding": [
+    {
+     "system": "http://www.ama-assn.org/go/cpt",
+     "code": "27447",
+     "display": "Total knee arthroplasty"
+    }
+   ],
+   "text": "Total knee arthroplasty"
+  },
+  "authoredOn": "2026-11-30"
+ },
+ "e5": {
+  "resourceType": "DeviceRequest",
+  "id": "e5-order",
+  "status": "draft",
+  "intent": "order",
+  "subject": {
+   "reference": "Patient/e5"
+  },
+  "codeCodeableConcept": {
+   "coding": [
+    {
+     "system": "https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
+     "code": "E2103",
+     "display": "Continuous glucose monitor"
+    }
+   ],
+   "text": "Continuous glucose monitor"
+  },
+  "authoredOn": "2026-11-30"
+ }
+}

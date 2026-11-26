@@ -1,0 +1,133 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e4",
+    "name": [
+     {
+      "given": [
+       "Dev"
+      ],
+      "family": "Patel"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1963-04-19"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e4-c1",
+    "subject": {
+     "reference": "Patient/e4"
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "239873007",
+       "display": "Osteoarthritis of knee"
+      }
+     ],
+     "text": "Osteoarthritis of knee"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "onsetDateTime": "2024-05-01"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e4-o1",
+    "subject": {
+     "reference": "Patient/e4"
+    },
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://example.org/fhir/CodeSystem/synthetic",
+       "code": "kl-grade",
+       "display": "Kellgren-Lawrence grade"
+      }
+     ],
+     "text": "Kellgren-Lawrence grade"
+    },
+    "effectiveDateTime": "2026-05-20",
+    "valueInteger": 4
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e4-o2",
+    "subject": {
+     "reference": "Patient/e4"
+    },
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "39156-5",
+       "display": "Body mass index"
+      }
+     ],
+     "text": "Body mass index"
+    },
+    "effectiveDateTime": "2026-11-10",
+    "valueQuantity": {
+     "value": 43.2,
+     "unit": "kg/m2"
+    }
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e4-p1",
+    "subject": {
+     "reference": "Patient/e4"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "91251008",
+       "display": "Physical therapy procedure"
+      }
+     ],
+     "text": "Physical therapy procedure"
+    },
+    "performedPeriod": {
+     "start": "2026-01-05",
+     "end": "2026-05-01"
+    }
+   }
+  }
+ ]
+}

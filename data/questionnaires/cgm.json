@@ -1,0 +1,79 @@
+{
+ "resourceType": "Questionnaire",
+ "id": "cgm",
+ "url": "http://example.org/payer/Questionnaire/cgm",
+ "status": "active",
+ "title": "Continuous glucose monitor: documentation (illustrative)",
+ "item": [
+  {
+   "linkId": "diabetes",
+   "text": "Diagnosis of diabetes mellitus?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "46635009",
+     "display": "Type 1 diabetes mellitus"
+    },
+    {
+     "system": "http://snomed.info/sct",
+     "code": "44054006",
+     "display": "Type 2 diabetes mellitus"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Condition"
+    }
+   ]
+  },
+  {
+   "linkId": "on_insulin",
+   "text": "Currently treated with insulin?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+     "code": "274783",
+     "display": "Insulin glargine"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "MedicationRequest"
+    }
+   ]
+  },
+  {
+   "linkId": "hypoglycemia",
+   "text": "History of problematic hypoglycemia?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "302866003",
+     "display": "Hypoglycemia"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Condition"
+    }
+   ]
+  },
+  {
+   "linkId": "last_visit",
+   "text": "Date of most recent visit with the treating practitioner",
+   "type": "date",
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Encounter"
+    }
+   ]
+  }
+ ]
+}

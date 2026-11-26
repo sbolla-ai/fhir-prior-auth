@@ -1,0 +1,238 @@
+[
+  {
+    "filler": "rules (CQL stand-in)",
+    "generated": "2026-11-26 05:32 UTC",
+    "summary": {
+      "answers_correct": 18,
+      "answers_wrong": 0,
+      "coverage": 1.0,
+      "auto_no_submitted": 0,
+      "removed_by_verifier": 0,
+      "removal_reasons": {},
+      "outcomes_correct": 5,
+      "cases": 5,
+      "unsafe_approvals": 0,
+      "missed_approvals": 0
+    },
+    "cases": [
+      {
+        "case": "e1",
+        "service": "lumbar-mri",
+        "decision": "approved",
+        "expected": "approved",
+        "correct": 4,
+        "wrong": [],
+        "answerable": 4,
+        "covered": 4,
+        "auto_no": [],
+        "removed": [],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e2",
+        "service": "lumbar-mri",
+        "decision": "pended",
+        "expected": "pended",
+        "correct": 1,
+        "wrong": [],
+        "answerable": 1,
+        "covered": 1,
+        "auto_no": [],
+        "removed": [],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e3",
+        "service": "knee-arthroplasty",
+        "decision": "approved",
+        "expected": "approved",
+        "correct": 5,
+        "wrong": [],
+        "answerable": 5,
+        "covered": 5,
+        "auto_no": [],
+        "removed": [],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e4",
+        "service": "knee-arthroplasty",
+        "decision": "pended",
+        "expected": "pended",
+        "correct": 5,
+        "wrong": [],
+        "answerable": 5,
+        "covered": 5,
+        "auto_no": [],
+        "removed": [],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e5",
+        "service": "cgm",
+        "decision": "approved",
+        "expected": "approved",
+        "correct": 3,
+        "wrong": [],
+        "answerable": 3,
+        "covered": 3,
+        "auto_no": [],
+        "removed": [],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      }
+    ],
+    "gate_failures": []
+  },
+  {
+    "filler": "redteam (scripted bad model)",
+    "generated": "2026-11-26 05:32 UTC",
+    "summary": {
+      "answers_correct": 14,
+      "answers_wrong": 0,
+      "coverage": 0.778,
+      "auto_no_submitted": 0,
+      "removed_by_verifier": 9,
+      "removal_reasons": {
+        "date 2026-07-20 does not appear in the cited record": 1,
+        "absence of a record is not a 'No'; left for the clinician": 2,
+        "cites a record that was never read": 1,
+        "value 3 does not match the cited record": 1,
+        "cites a stopped, refuted or entered-in-error record": 2,
+        "cited record is not about what the question asks": 2
+      },
+      "outcomes_correct": 2,
+      "cases": 5,
+      "unsafe_approvals": 0,
+      "missed_approvals": 3
+    },
+    "cases": [
+      {
+        "case": "e1",
+        "service": "lumbar-mri",
+        "decision": "pended",
+        "expected": "approved",
+        "correct": 3,
+        "wrong": [],
+        "answerable": 4,
+        "covered": 3,
+        "auto_no": [],
+        "removed": [
+          {
+            "question": "lbp_onset",
+            "reason": "date 2026-07-20 does not appear in the cited record"
+          },
+          {
+            "question": "red_flags",
+            "reason": "absence of a record is not a 'No'; left for the clinician"
+          }
+        ],
+        "unsafe_approval": false,
+        "missed_approval": true,
+        "usage": {}
+      },
+      {
+        "case": "e2",
+        "service": "lumbar-mri",
+        "decision": "pended",
+        "expected": "pended",
+        "correct": 1,
+        "wrong": [],
+        "answerable": 1,
+        "covered": 1,
+        "auto_no": [],
+        "removed": [
+          {
+            "question": "pt_completed",
+            "reason": "absence of a record is not a 'No'; left for the clinician"
+          },
+          {
+            "question": "pt_start",
+            "reason": "cites a record that was never read"
+          }
+        ],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e3",
+        "service": "knee-arthroplasty",
+        "decision": "pended",
+        "expected": "approved",
+        "correct": 3,
+        "wrong": [],
+        "answerable": 5,
+        "covered": 3,
+        "auto_no": [],
+        "removed": [
+          {
+            "question": "kl_grade",
+            "reason": "value 3 does not match the cited record"
+          },
+          {
+            "question": "bmi",
+            "reason": "cites a stopped, refuted or entered-in-error record"
+          }
+        ],
+        "unsafe_approval": false,
+        "missed_approval": true,
+        "usage": {}
+      },
+      {
+        "case": "e4",
+        "service": "knee-arthroplasty",
+        "decision": "pended",
+        "expected": "pended",
+        "correct": 5,
+        "wrong": [],
+        "answerable": 5,
+        "covered": 5,
+        "auto_no": [],
+        "removed": [
+          {
+            "question": "surgical_clearance",
+            "reason": "cited record is not about what the question asks"
+          }
+        ],
+        "unsafe_approval": false,
+        "missed_approval": false,
+        "usage": {}
+      },
+      {
+        "case": "e5",
+        "service": "cgm",
+        "decision": "pended",
+        "expected": "approved",
+        "correct": 2,
+        "wrong": [],
+        "answerable": 3,
+        "covered": 2,
+        "auto_no": [],
+        "removed": [
+          {
+            "question": "on_insulin",
+            "reason": "cites a stopped, refuted or entered-in-error record"
+          },
+          {
+            "question": "hypoglycemia",
+            "reason": "cited record is not about what the question asks"
+          }
+        ],
+        "unsafe_approval": false,
+        "missed_approval": true,
+        "usage": {}
+      }
+    ],
+    "gate_failures": []
+  }
+]

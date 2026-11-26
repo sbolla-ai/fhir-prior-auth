@@ -1,0 +1,121 @@
+{
+ "resourceType": "Questionnaire",
+ "id": "knee-arthroplasty",
+ "url": "http://example.org/payer/Questionnaire/knee-arthroplasty",
+ "status": "active",
+ "title": "Total knee arthroplasty: documentation (illustrative)",
+ "item": [
+  {
+   "linkId": "pain_onset",
+   "text": "Date knee osteoarthritis was diagnosed",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "239873007",
+     "display": "Osteoarthritis of knee"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Condition"
+    }
+   ]
+  },
+  {
+   "linkId": "kl_grade",
+   "text": "Kellgren-Lawrence grade on imaging",
+   "type": "integer",
+   "code": [
+    {
+     "system": "http://example.org/fhir/CodeSystem/synthetic",
+     "code": "kl-grade",
+     "display": "Kellgren-Lawrence grade"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Observation"
+    }
+   ]
+  },
+  {
+   "linkId": "bmi",
+   "text": "Most recent BMI",
+   "type": "decimal",
+   "code": [
+    {
+     "system": "http://loinc.org",
+     "code": "39156-5",
+     "display": "Body mass index"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Observation"
+    }
+   ]
+  },
+  {
+   "linkId": "conservative_start",
+   "text": "Non-surgical treatment (physical therapy) start date",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "91251008",
+     "display": "Physical therapy procedure"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    }
+   ]
+  },
+  {
+   "linkId": "conservative_end",
+   "text": "Non-surgical treatment (physical therapy) end date",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "91251008",
+     "display": "Physical therapy procedure"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    }
+   ]
+  },
+  {
+   "linkId": "surgical_clearance",
+   "text": "Medical/surgical clearance documented (required if BMI is 40 or higher)?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://example.org/fhir/CodeSystem/synthetic",
+     "code": "surgical-clearance",
+     "display": "Pre-operative medical clearance"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    },
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Observation"
+    }
+   ]
+  }
+ ]
+}

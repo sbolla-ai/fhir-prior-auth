@@ -1,0 +1,125 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e5",
+    "name": [
+     {
+      "given": [
+       "Eve"
+      ],
+      "family": "Nakamura"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1999-08-08"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e5-c1",
+    "subject": {
+     "reference": "Patient/e5"
+    },
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "46635009",
+       "display": "Type 1 diabetes mellitus"
+      }
+     ],
+     "text": "Type 1 diabetes mellitus"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active",
+       "display": "active"
+      }
+     ],
+     "text": "active"
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "confirmed",
+       "display": "confirmed"
+      }
+     ],
+     "text": "confirmed"
+    },
+    "onsetDateTime": "2010-03-01"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "e5-m1",
+    "subject": {
+     "reference": "Patient/e5"
+    },
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "274783",
+       "display": "Insulin glargine"
+      }
+     ],
+     "text": "Insulin glargine"
+    },
+    "authoredOn": "2025-01-10"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "MedicationRequest",
+    "id": "e5-m2",
+    "subject": {
+     "reference": "Patient/e5"
+    },
+    "status": "stopped",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809",
+       "display": "Metformin"
+      }
+     ],
+     "text": "Metformin"
+    },
+    "authoredOn": "2019-01-01"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "e5-e1",
+    "subject": {
+     "reference": "Patient/e5"
+    },
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB",
+     "display": "ambulatory"
+    },
+    "period": {
+     "start": "2026-09-15",
+     "end": "2026-09-15"
+    }
+   }
+  }
+ ]
+}

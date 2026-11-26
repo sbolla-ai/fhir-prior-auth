@@ -1,0 +1,99 @@
+{
+ "resourceType": "Questionnaire",
+ "id": "lumbar-mri",
+ "url": "http://example.org/payer/Questionnaire/lumbar-mri",
+ "status": "active",
+ "title": "Lumbar spine MRI: documentation (illustrative)",
+ "item": [
+  {
+   "linkId": "lbp_onset",
+   "text": "Date low back pain began",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "279039007",
+     "display": "Low back pain"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Condition"
+    }
+   ]
+  },
+  {
+   "linkId": "pt_completed",
+   "text": "Physical therapy completed or in progress?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "91251008",
+     "display": "Physical therapy procedure"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    }
+   ]
+  },
+  {
+   "linkId": "pt_start",
+   "text": "Physical therapy start date",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "91251008",
+     "display": "Physical therapy procedure"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    }
+   ]
+  },
+  {
+   "linkId": "pt_end",
+   "text": "Physical therapy end date",
+   "type": "date",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "91251008",
+     "display": "Physical therapy procedure"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Procedure"
+    }
+   ]
+  },
+  {
+   "linkId": "red_flags",
+   "text": "Red-flag findings present (e.g. cauda equina syndrome)?",
+   "type": "boolean",
+   "code": [
+    {
+     "system": "http://snomed.info/sct",
+     "code": "192970008",
+     "display": "Cauda equina syndrome"
+    }
+   ],
+   "extension": [
+    {
+     "url": "http://example.org/fhir/StructureDefinition/evidence-resource-types",
+     "valueString": "Condition"
+    }
+   ]
+  }
+ ]
+}

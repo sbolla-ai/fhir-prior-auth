@@ -1,0 +1,61 @@
+{
+ "request_date": "2026-11-30",
+ "cases": {
+  "e1": {
+   "service": "lumbar-mri",
+   "answers": {
+    "lbp_onset": "2026-08-20",
+    "pt_completed": true,
+    "pt_start": "2026-09-01",
+    "pt_end": "2026-10-20",
+    "red_flags": null
+   },
+   "expected_outcome": "approved"
+  },
+  "e2": {
+   "service": "lumbar-mri",
+   "answers": {
+    "lbp_onset": "2026-10-01",
+    "pt_completed": null,
+    "pt_start": null,
+    "pt_end": null,
+    "red_flags": null
+   },
+   "expected_outcome": "pended"
+  },
+  "e3": {
+   "service": "knee-arthroplasty",
+   "answers": {
+    "pain_onset": "2025-11-15",
+    "kl_grade": 4,
+    "bmi": 31.4,
+    "conservative_start": "2026-03-01",
+    "conservative_end": "2026-07-15",
+    "surgical_clearance": null
+   },
+   "expected_outcome": "approved"
+  },
+  "e4": {
+   "service": "knee-arthroplasty",
+   "answers": {
+    "pain_onset": "2024-05-01",
+    "kl_grade": 4,
+    "bmi": 43.2,
+    "conservative_start": "2026-01-05",
+    "conservative_end": "2026-05-01",
+    "surgical_clearance": null
+   },
+   "expected_outcome": "pended"
+  },
+  "e5": {
+   "service": "cgm",
+   "answers": {
+    "diabetes": true,
+    "on_insulin": true,
+    "hypoglycemia": null,
+    "last_visit": "2026-09-15"
+   },
+   "expected_outcome": "approved"
+  }
+ }
+}
